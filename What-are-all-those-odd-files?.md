@@ -1,0 +1,1 @@
+The `ve_data_science` repository contains an awful lot of odd files. This page is here to explain them:
