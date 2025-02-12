@@ -1,13 +1,9 @@
 The `ve_data_science` repository contains an awful lot of odd files that are used for configuring the data quality and formatting setup of the repositor. The listing below shows all of the key files used to set up the repo and a short description. The list includes 'hidden' files, which start with a dot.
 
-* `.git`: 
-* `.github/workflows/ci.yaml`: 
-* `.gitignore`: 
-
 <table>
     <tr>
         <td><code>.git </code> </td>
-        <td>Used by `git` to keep track of all of file changes. Ignore it.</td>
+        <td>Used by <code>git</code> to keep track of all of file changes. Ignore it.</td>
     </tr>
     <tr>
         <td><code>.github/workflows/ci.yaml </code> </td>
@@ -15,7 +11,7 @@ The `ve_data_science` repository contains an awful lot of odd files that are use
     </tr>
     <tr>
         <td><code>.gitignore </code> </td>
-        <td>Used to manage a set of files that `git` should not manage - these files will not be added and any changes will not be tracked.</td>
+        <td>Used to manage a set of files that <code>git</code> should not manage - these files will not be added and any changes will not be tracked.</td>
     </tr>
     <tr>
         <td><code>.lintr </code> </td>
