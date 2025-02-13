@@ -20,8 +20,7 @@ files, all of the changes ever made to those files. It also contains the details
 the branches containing active versions of the code that differ from the core `main` branch.
 Those changes are hidden away in the `.git` folder.
 
-See [using git guide] for details on using Git.
-
+See the [GitHub Overview](../Github-Overview) for details on working with Git and GitHub.
 
 ## Setting up the repository for use
 
