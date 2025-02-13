@@ -65,10 +65,7 @@ to use.
    This command can take quite a long time to run - among other things, it is installing
    a separate version of R just to be used for file checking!
 
-6. Whenever you are working in the repo, use `poetry shell` to start up the environment
-   first.
-
-7. If you do not have R 4.4.2 installed, you will now need to install it. We are using
+6. If you do not have R 4.4.2 installed, you will now need to install it. We are using
    a system called `renv` to ensure that the project team uses the same versions of the R 
    and all the required packages, so if you have an older version of R then you will need
    to upgrade it.
