@@ -77,5 +77,9 @@ The `ve_data_science` repository contains an awful lot of odd files that are use
         <td><code>renv/settings.json </code> </td>
         <td>Settings details for the <code>renv</code> package manager.</td>
     </tr>
+    <tr>
+        <td><code>system_dependencies.R </code> </td>
+        <td>This is used to declare the use of R packages that are used in the repository system and which are not used by actual analytical code.</td>
+    </tr>
 </table>
 
