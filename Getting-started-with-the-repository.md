@@ -50,8 +50,7 @@ to use.
 4. If you are using Visual Studio Code, then it needs to know which python setup to use for running Python
    code and for running Python code quality tools. This is done by setting the Python
    interpreter path to match the one that `poetry` just created:
-    * Run `poetry env list --full-path`, copy the result and add `/bin/python` to the
-      end. For example:
+    * Run `poetry env list --full-path`, copy the result and then either add `/bin/python` (on MacOS or Linux) or `\Scripts\python.exe` (on Windows) to the end. For example:
       `/Users/dorme/Library/Caches/pypoetry/virtualenvs/ve-data-science-ND1juKN--py3.12/bin/python`
     * In the VSCode menus, select View > Command Palette and then enter `interpreter` in
       the box to find the `Python: Select Interpreter` command. Click on `Enter
