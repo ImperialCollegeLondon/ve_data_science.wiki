@@ -1,6 +1,9 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>📘 Notes: Uploading an R Script to a GitHub Repository</h1>
+
+(This text was written by @arne-exe and is copied directly from https://github.com/ImperialCollegeLondon/ve_data_science/issues/22#issuecomment-2740835471)
+
 <p>These notes should help guide you through uploading an R script to a GitHub repository using Git, Visual Studio Code (VSC), and best practices for version control, branch management, and code formatting.</p>
 <hr>
 <h2>✅ Prerequisites</h2> 
@@ -128,5 +131,8 @@ git pull origin main
 <li>Communicate clearly in PRs and commit messages</li>
 <li>Ask for help if <code inline="">lintr</code> feedback is confusing — even paste the code into ChatGPT for help!</li>
 </ul></body></html><!--EndFragment-->
+
+
+
 </body>
 </html>
